@@ -1,0 +1,5 @@
+id,date,source,label,baseline,candidate
+s01,2026-03-01,synthetic-a,1,1,1
+s02,2026-03-02,synthetic-a,0,1,0
+s03,2026-04-04,synthetic-b,1,0,
+s04,2026-04-09,synthetic-b,0,0,0
